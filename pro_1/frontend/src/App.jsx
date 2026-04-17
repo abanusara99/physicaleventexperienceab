@@ -7,7 +7,7 @@ function App() {
   const [status, setStatus] = useState(null)
 
   useEffect(() => {
-    fetch('http://127.0.0.1:5000/api/status')
+    fetch('/api/status')
       .then(res => res.json())
       .then(data => setStatus(data))
       .catch(err => console.error("Backend not reachable:", err))
